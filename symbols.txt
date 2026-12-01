@@ -1,0 +1,7 @@
+BLACK = 8
+DRAW = 10
+ROW = 18
+START = 0
+color = 16
+ptr = 17
+rows = 18
