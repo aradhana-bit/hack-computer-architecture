@@ -55,6 +55,7 @@ hack-computer-architecture/
 ├── Memory.hdl
 ├── Computer.hdl
 ├── assembler.py
+├── symbols.txt
 ├── test_assembler.py
 ├── Box.asm
 ├── Box.hack
@@ -83,6 +84,8 @@ Run these commands from the repository root.
 ```bash
 python assembler.py Box.asm
 ```
+
+This generates both `Box.hack` and `symbols.txt`. The symbol table records the labels and variables used by the assembled program.
 
 **Run assembler unit tests**
 
