@@ -95,9 +95,14 @@ def main():
     input_path = Path(sys.argv[1])
     output_path = input_path.with_suffix(".hack")
     try:
-        machine_code, _ = assemble(input_path.read_text(encoding="utf-8"))
+        machine_code, symbols = assemble(input_path.read_text(encoding="utf-8"))
         output_path.write_text("\n".join(machine_code) + "\n", encoding="utf-8")
+        symbols_path = input_path.with_name("symbols.txt")
+        user_symbols = {name: address for name, address in symbols.items() if name not in PREDEFINED}
+        symbols_text = "\n".join(f"{name} = {address}" for name, address in sorted(user_symbols.items()))
+        symbols_path.write_text(symbols_text + ("\n" if symbols_text else ""), encoding="utf-8")
         print(f"Assembly successful: {output_path} ({len(machine_code)} instructions)")
+        print(f"Symbol table saved: {symbols_path}")
     except (OSError, AssemblyError) as error:
         print(error)
         raise SystemExit(1)
