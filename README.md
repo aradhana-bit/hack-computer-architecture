@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="README-BANNER.svg" alt="hack-computer-architecture — Building ideas into reality" width="100%" />
+
+</div>
+
+<div align="center">
+
 # Hack Computer Architecture
 
 **A Nand2Tetris implementation of the Hack computer using HDL, Hack assembly, and a Python assembler.**
