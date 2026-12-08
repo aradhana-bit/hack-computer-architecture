@@ -4,7 +4,7 @@
 
 **A Nand2Tetris implementation of the Hack computer using HDL, Hack assembly, and a Python assembler.**
 
-<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+<img src="https://img.shields.io/badge/HACK%20COMPUTER-64748B?style=for-the-badge" alt="hack-computer-architecture theme" />
 
 [Repository](https://github.com/aradhana-bit/hack-computer-architecture) · [GitHub Profile](https://github.com/aradhana-bit)
 
