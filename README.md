@@ -12,7 +12,7 @@
 
 <img src="https://img.shields.io/badge/HACK%20COMPUTER-64748B?style=for-the-badge" alt="hack-computer-architecture theme" />
 
-[Repository](https://github.com/aradhana-bit/hack-computer-architecture) · [GitHub Profile](https://github.com/aradhana-bit)
+**[Live project showcase](https://hack-computer-architecture-demo.onrender.com)** · [Repository](https://github.com/aradhana-bit/hack-computer-architecture) · [GitHub Profile](https://github.com/aradhana-bit)
 
 </div>
 
