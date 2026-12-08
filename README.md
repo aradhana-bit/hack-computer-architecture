@@ -2,9 +2,11 @@
 
 # Hack Computer Architecture
 
-**Nand to Tetris – I · ETCCNT301**
+**A Nand2Tetris implementation of the Hack computer using HDL, Hack assembly, and a Python assembler.**
 
-A hands-on implementation of the Hack computer architecture using HDL, Hack assembly, and Python.
+<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+
+[Repository](https://github.com/aradhana-bit/hack-computer-architecture) · [GitHub Profile](https://github.com/aradhana-bit)
 
 </div>
 
@@ -108,7 +110,7 @@ The repository includes source files and official test assets. Hardware Simulato
 
 <div align="center">
 
-**K.R. Mangalam University**  
+**K.R. Mangalam University**
 *School of Engineering & Technology*
 
 </div>
